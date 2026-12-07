@@ -158,7 +158,7 @@
     <p>The app keeps a few things on the phone itself: which server you use, your sign-in, a copy of your site and its units so the app works with no internet, the GCUs paired with this phone, the passwords the app set on your GCUs (in the phone's secure storage), and photos waiting to upload. Deleting the app removes them.</p>
 
     <h3>What we do not collect</h3>
-    <p>We do not collect your location, contacts, messages, browsing history, payment card details or advertising identifiers. The app contains no analytics, crash-reporting or advertising tools, does not use the microphone and does not send push notifications.</p>
+    <p>We do not collect your location, contacts, messages, browsing history, payment card details or advertising identifiers. The app contains no analytics, crash-reporting or advertising tools and does not send push notifications. It uses the microphone only when you choose to talk to West (section 3), and it does not keep recordings.</p>
 
     <h2 id="phone">3. Bluetooth, location, camera and your network</h2>
     <h3>Bluetooth</h3>
@@ -167,6 +167,8 @@
     <p>The app does not read your location. Android 11 and older require the Location permission before any app can scan for Bluetooth devices, so on those phones the app asks for it for that reason only; it does not read or store where you are. On Android 12 and later, and on iPhone, the app does not ask for location. The site address in section 2 is only what you type.</p>
     <h3>Camera and photos</h3>
     <p>The app opens the camera or your photo library only when you choose to add a photo, and you pick one photo at a time. It asks the phone for the picture only, not details such as where it was taken, saves it at upload size and sends it to the pod's album. It does not look at the rest of your photo library.</p>
+    <h3>Microphone and speech</h3>
+    <p>The app turns the microphone on only while you talk to West, after you tap the microphone button, and the phone asks your permission the first time. Your phone turns what you say into text: on the phone itself where it can, otherwise through your phone maker's speech recognition service (Apple on iPhone, Google on Android), under that company's privacy terms. The app then sends West the text, exactly as if you had typed it. No recording of your voice is sent to us or to any other company by the app, and the app keeps no recordings. You can always type instead.</p>
     <h3>Your local network</h3>
     <p>When your phone and a GCU are on the same WiFi, the app can talk to the GCU directly. That traffic stays on your own network and does not reach our servers. It is not encrypted, so use it on a network you trust. Bluetooth and the connections to GCU Cloud and the GCU Manager are always encrypted.</p>
 
@@ -174,6 +176,7 @@
     <p>Some GCU Cloud and GCU Manager features use Claude AI models from Anthropic:</p>
     <ul>
       <li><strong>Help assistant (West):</strong> the question you type, with a summary of your site's GCUs and their current readings. To answer a question about the past, it also looks up your site's history and sends what it found: past readings, when equipment switched, the automatic rules, alerts sent, GCU events, the grow program, Insights findings, photo notes, and who changed what (by username). Conversations are not stored.</li>
+      <li><strong>West's voice:</strong> when West reads a reply aloud in its own voice (only on sites where it is switched on), we send the text of that spoken reply to our text-to-speech provider, Deepgram, which turns it into audio and sends it back to the app. Deepgram receives only the words West says, never a recording of you, your name or your email address. Where it is not switched on, your phone reads the reply with its own voice and nothing more is sent.</li>
       <li><strong>Morning summary:</strong> only for people who switch it on. Each morning, what happened at the site overnight: findings, alerts sent, GCUs that went offline, and changes people made (by username).</li>
       <li><strong>AI Insights:</strong> each night, a summary of each room's readings, how its equipment ran and its grow program.</li>
       <li><strong>Photo analysis:</strong> a photo, earlier photos of the same spot, your note and the room's conditions since the last photo.</li>
@@ -192,6 +195,11 @@
         <span class="badge">AI</span>
         <h3>Anthropic</h3>
         <p>Runs the AI features in section 4, with the information listed there.</p>
+      </div>
+      <div class="card">
+        <span class="badge">Voice</span>
+        <h3>Deepgram</h3>
+        <p>Turns the text of West's spoken replies into audio, on sites where West's voice is switched on (section 4). It receives the words West says, not your voice.</p>
       </div>
       <div class="card">
         <span class="badge">Email</span>
