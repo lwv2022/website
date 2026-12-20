@@ -1,0 +1,87 @@
+/* LWV help videos (assets/js/learn.js): Watch strips, Watch links in product cards, the /learn/ list, the player.
+   Site tokens from style.css; light theme only. Every spot is [hidden] until a released video fills it. */
+[data-learn][hidden], [data-learn-empty][hidden], [data-learn-error][hidden] { display: none !important; }
+
+/* A Watch strip: a section of a page */
+.lv-strip { padding: 8px 0 48px; }
+.lv-strip-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; margin-bottom: 18px; }
+.lv-strip-head .h2 { margin: 4px 0 0; }
+.lv-strip-head p { margin: 6px 0 0; color: var(--muted); max-width: 640px; }
+.lv-all { font-size: 14px; font-weight: 700; color: #0072a3; white-space: nowrap; }
+
+/* Poster cards */
+.lv-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; }
+.lv-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; color: var(--text); box-shadow: 0 1px 2px rgba(15,23,42,.04); transition: box-shadow .15s ease, transform .15s ease, border-color .15s ease; }
+.lv-card:hover { text-decoration: none; box-shadow: var(--shadow); transform: translateY(-2px); border-color: #bae6fd; }
+.lv-card:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.lv-thumb { position: relative; display: block; aspect-ratio: 16 / 9; background: #e7edf4; overflow: hidden; }
+.lv-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.lv-play { position: absolute; left: 12px; bottom: 12px; width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,.95); color: #0072a3; display: grid; place-items: center; box-shadow: 0 4px 14px rgba(15,23,42,.28); transition: transform .15s ease; }
+.lv-play svg { margin-left: 2px; }
+.lv-card:hover .lv-play { transform: scale(1.08); }
+.lv-len { position: absolute; right: 10px; bottom: 12px; background: rgba(15,23,42,.8); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .02em; padding: 3px 8px; border-radius: 6px; }
+.lv-body { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px 16px; flex: 1; }
+.lv-title { font-size: 16px; font-weight: 700; line-height: 1.3; color: #0f172a; }
+.lv-sum { font-size: 14px; line-height: 1.45; color: var(--muted); }
+.lv-needs { display: block; font-size: 13px; font-weight: 600; line-height: 1.4; color: #0f766e; }
+.lv-body .lv-needs { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--border); }
+.lv-body .lv-sum + .lv-needs { margin-top: 8px; }
+
+/* On a phone a strip is one row you swipe; the /learn/ page stacks */
+@media (max-width: 620px) {
+  .lv-row { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 80%; overflow-x: auto; scroll-snap-type: x mandatory; padding: 2px 20px 12px; margin: 0 -20px; scroll-padding: 0 20px; -webkit-overflow-scrolling: touch; }
+  .lv-row .lv-card { scroll-snap-align: start; }
+  .lv-grid:not(.lv-row) { grid-template-columns: 1fr; }
+}
+
+/* Watch links inside a product card */
+.lv-spot-links { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
+.lv-spot-links .lv-label { display: block; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #0072a3; margin-bottom: 6px; }
+.lv-links { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.lv-links li { display: flex; flex-direction: column; }
+.lv-link { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 4px 0; color: #0f172a; font-size: 14px; font-weight: 600; line-height: 1.3; }
+.lv-link:hover { text-decoration: none; color: #0072a3; }
+.lv-link:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 8px; }
+.lv-dot { flex: none; width: 28px; height: 28px; border-radius: 50%; background: #f0f9ff; border: 1px solid #bae6fd; color: #0072a3; display: grid; place-items: center; }
+.lv-dot svg { margin-left: 1px; }
+.lv-link:hover .lv-dot { background: #e0f2fe; }
+.lv-link-len { margin-left: auto; font-size: 12px; font-weight: 600; color: var(--muted); }
+.lv-links .lv-needs { margin: -2px 0 4px 38px; font-size: 12px; }
+
+/* The /learn/ list */
+.lv-group + .lv-group { margin-top: 40px; }
+.lv-group-title { font-size: 20px; color: #0f172a; margin: 0 0 14px; }
+
+/* The player */
+.lv-dialog { padding: 0; border: 0; border-radius: 18px; width: min(960px, calc(100vw - 32px)); max-width: none; max-height: calc(100vh - 32px); background: #fff; color: var(--text); box-shadow: 0 30px 80px rgba(2,6,23,.45); overflow: auto; }
+.lv-dialog::backdrop { background: rgba(15,23,42,.72); }
+.lv-frame { position: relative; }
+.lv-video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #0f172a; }
+.lv-close { position: absolute; top: 10px; right: 10px; z-index: 2; width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(15,23,42,.72); color: #fff; display: grid; place-items: center; cursor: pointer; }
+.lv-close:hover { background: rgba(15,23,42,.9); }
+.lv-close:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.lv-meta { padding: 18px 22px 22px; }
+.lv-meta h2 { margin: 0 0 4px; font-size: 22px; line-height: 1.25; color: #0f172a; }
+.lv-dialog-len { margin: 0 0 10px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.lv-dialog-sum { margin: 0 0 10px; max-width: 64ch; }
+.lv-dialog-needs { margin: 0 0 12px; }
+.lv-dialog-page { font-size: 14px; font-weight: 700; color: #0072a3; }
+@media (max-width: 620px) {
+  .lv-dialog { width: 100vw; max-height: 100vh; border-radius: 0; margin: auto 0; }
+  .lv-meta { padding: 14px 16px 18px; }
+  .lv-meta h2 { font-size: 19px; }
+}
+
+/* The /learn/ list on a phone: each video a compact row (poster left, words right), so a group reads at a glance */
+@media (max-width: 620px) {
+  .lv-group .lv-card { display: grid; grid-template-columns: 136px 1fr; align-items: start; border-radius: 14px; }
+  .lv-group .lv-thumb { height: 100%; min-height: 84px; aspect-ratio: auto; }
+  .lv-group .lv-play { width: 32px; height: 32px; left: 8px; bottom: 8px; }
+  .lv-group .lv-play svg { width: 16px; height: 16px; }
+  .lv-group .lv-len { right: 6px; bottom: 8px; font-size: 11px; padding: 2px 6px; }
+  .lv-group .lv-body { padding: 10px 12px 12px; gap: 3px; }
+  .lv-group .lv-title { font-size: 15px; }
+  .lv-group .lv-sum { font-size: 13px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .lv-group .lv-body .lv-needs { font-size: 12px; padding-top: 6px; }
+  .lv-group .lv-grid { gap: 12px; }
+}

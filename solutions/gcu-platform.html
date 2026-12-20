@@ -20,7 +20,9 @@
 <link rel="shortcut icon" href="../favicon.png">
 
 <link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/learn.css">
 <script defer src="../assets/js/main.js"></script>
+<script defer src="../assets/js/learn.js"></script>
 <style>
   .hero-solution { background: linear-gradient(100deg, rgba(15,23,42,.94) 0%, rgba(19,78,74,.78) 60%, rgba(15,23,42,.5) 100%), url(../images/grow/vertical-farm-led.jpg) center/cover no-repeat; color: #fff; padding: 96px 0; }
   .hero-solution .kicker { color: #5eead4; }
@@ -184,6 +186,7 @@
         <h3>LWV-GCU app</h3>
         <p class="muted">Set up a GCU from your phone over Bluetooth, using the PIN printed on its label, and run the room on site even where there is no signal. The same app opens your rooms in GCU Cloud and on GCU Manager sites.</p>
         <p class="muted" style="margin-top:8px">Free on the <a href="https://apps.apple.com/us/app/lwv-gcu/id6834633544">App Store</a> and <a href="https://play.google.com/store/apps/details?id=com.legacywestventures.gcusetup">Google Play</a>.</p>
+        <div class="lv-spot-links" data-learn="product=app" data-learn-show="links" hidden><span class="lv-label">Watch</span><div data-learn-slot></div></div>
       </div>
     </div>
   </section>
@@ -213,6 +216,17 @@
     </div>
   </section>
 
+  <!-- Watch: filled by assets/js/learn.js from GCU Cloud's public catalog (released videos only); stays hidden while none match -->
+  <section class="lv-strip" data-learn="product=gcu and place=gcu.outputs,gcu.rules,gcu.sensors,gcu.hvac,gcu.alerts,gcu.grow,gcu.trend" hidden>
+    <div class="container">
+      <div class="lv-strip-head">
+        <div><span class="kicker">Watch</span><h2 class="h2">See How the GCU Runs a Room</h2><p>Short narrated videos, with captions, on the controls you use every day.</p></div>
+        <a class="lv-all" href="../learn/">All help videos</a>
+      </div>
+      <div data-learn-slot></div>
+    </div>
+  </section>
+
   <section class="solution-section">
     <div class="container">
       <span class="kicker">Hardware We Build</span>
@@ -236,6 +250,7 @@
           </ul>
           <div class="use-case">→ One per room, pod or container</div>
           <div class="ds-links"><a href="../datasheets/LWV-GCU-V5-RevB-Datasheet.pdf">GCU V5 datasheet (PDF)</a></div>
+          <div class="lv-spot-links" data-learn="product=gcu and place=gcu.fleet,gcu.hardware and needs!=irb,io4,cs1,plug" data-learn-show="links" hidden><span class="lv-label">Watch</span><div data-learn-slot></div></div>
         </div>
 
         <div class="product-card">
@@ -251,6 +266,7 @@
           </ul>
           <div class="use-case">→ Switch it. Dim it. One small module per room</div>
           <div class="ds-links"><a href="../datasheets/LWV-IO-4R2D-RevC-Datasheet.pdf">LWV-IO-4R2D datasheet (PDF)</a></div>
+          <div class="lv-spot-links" data-learn="product=io or needs=io4" data-learn-show="links" data-learn-have="io4" hidden><span class="lv-label">Watch</span><div data-learn-slot></div></div>
         </div>
 
         <div class="product-card">
@@ -266,6 +282,7 @@
           </ul>
           <div class="use-case">→ One per mini-split head, usually two per container</div>
           <div class="ds-links"><a href="../datasheets/LWV-IR-BLASTER-RevC-Datasheet.pdf">IR blaster datasheet (PDF)</a><a href="../ir-blaster/">Manuals &amp; datasheets</a></div>
+          <div class="lv-spot-links" data-learn="product=irb or needs=irb" data-learn-show="links" data-learn-have="irb" hidden><span class="lv-label">Watch</span><div data-learn-slot></div></div>
         </div>
 
         <div class="product-card">
@@ -304,6 +321,7 @@
           </ul>
           <div class="use-case">→ One per room or pod, on the GCU bus</div>
           <div class="ds-links"><a href="../datasheets/LWV-CS-1-RevA-Datasheet.pdf">CS-1 datasheet (PDF)</a><a href="../cs-1/">Manuals &amp; datasheets</a></div>
+          <div class="lv-spot-links" data-learn="product=cs1 or needs=cs1,plug" data-learn-show="links" data-learn-have="cs1" hidden><span class="lv-label">Watch</span><div data-learn-slot></div></div>
         </div>
 
         <div class="product-card">
@@ -319,6 +337,7 @@
           </ul>
           <div class="use-case">→ Start with one controller, add modules as you grow</div>
           <div class="ds-links"><a href="../datasheets/LWV-FIO-C-RevA-Datasheet.pdf">FIO-C datasheet (PDF)</a><a href="../datasheets/LWV-FIO-P4-RevA-Datasheet.pdf">FIO-P4 (PDF)</a><a href="../datasheets/LWV-FIO-WQ-RevD-Datasheet.pdf">FIO-WQ (PDF)</a></div>
+          <div class="lv-spot-links" data-learn="product=fio or needs=fio-c,fio-p4,fio-wq" data-learn-show="links" data-learn-have="fio-c" hidden><span class="lv-label">Watch</span><div data-learn-slot></div></div>
         </div>
       </div>
 
@@ -420,6 +439,7 @@
       <a href="https://www.linkedin.com/company/lwviot" target="_blank" rel="noopener">LinkedIn</a>
       <a href="mailto:info@legacywestventures.com">Contact</a>
       <a href="/privacy.html">Privacy</a>
+      <a href="../learn/" data-learn="" data-learn-show="reveal" hidden>Help videos</a>
     </div>
   </div>
 </footer>

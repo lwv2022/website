@@ -20,7 +20,9 @@
 <link rel="shortcut icon" href="/favicon.png">
 
 <link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/learn.css">
 <script defer src="/assets/js/main.js"></script>
+<script defer src="/assets/js/learn.js"></script>
 <style>
   .hero-support { padding: 56px 0 8px; }
   .hero-support h1 { font-size: 40px; line-height: 1.1; margin: 8px 0 12px; }
@@ -96,6 +98,17 @@
     </div>
   </section>
 
+  <!-- Watch: filled by assets/js/learn.js from GCU Cloud's public catalog (released videos only); stays hidden while none match -->
+  <section class="lv-strip" data-learn="product=irb or needs=irb" data-learn-have="irb" hidden>
+    <div class="container">
+      <div class="lv-strip-head">
+        <div><span class="kicker">Watch</span><h2 class="h2">Short Videos on the IR Blaster</h2></div>
+        <a class="lv-all" href="/learn/">All help videos</a>
+      </div>
+      <div data-learn-slot></div>
+    </div>
+  </section>
+
   <section class="section" style="padding-top:8px">
     <div class="container">
       <span class="kicker">On the blaster</span>
@@ -160,6 +173,7 @@
       <a href="https://www.linkedin.com/company/lwviot" target="_blank" rel="noopener">LinkedIn</a>
       <a href="mailto:info@legacywestventures.com">Contact</a>
       <a href="/privacy.html">Privacy</a>
+      <a href="/learn/" data-learn="" data-learn-show="reveal" hidden>Help videos</a>
     </div>
   </div>
 </footer>

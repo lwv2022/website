@@ -20,7 +20,9 @@
 <link rel="shortcut icon" href="../favicon.png">
 
 <link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/learn.css">
 <script defer src="../assets/js/main.js"></script>
+<script defer src="../assets/js/learn.js"></script>
 <style>
   .hero-solution { background: linear-gradient(100deg, rgba(15,23,42,.95) 0%, rgba(30,41,59,.82) 55%, rgba(15,23,42,.6) 100%), url(../images/grow/vertical-farm-dark.jpg) center/cover no-repeat; color: #fff; padding: 88px 0; }
   .hero-solution .kicker { color: #5eead4; }
@@ -268,6 +270,17 @@
     </div>
   </section>
 
+  <!-- Watch: filled by assets/js/learn.js from GCU Cloud's public catalog (released videos only); stays hidden while none match -->
+  <section class="lv-strip" data-learn="product=manager" hidden>
+    <div class="container">
+      <div class="lv-strip-head">
+        <div><span class="kicker">Watch</span><h2 class="h2">Short Videos on GCU Manager</h2><p>Narrated, with captions, on the pages your team uses.</p></div>
+        <a class="lv-all" href="../learn/">All help videos</a>
+      </div>
+      <div data-learn-slot></div>
+    </div>
+  </section>
+
   <section class="solution-section">
     <div class="container">
       <div class="two-col">
@@ -333,6 +346,7 @@
       <a href="https://www.linkedin.com/company/lwviot" target="_blank" rel="noopener">LinkedIn</a>
       <a href="mailto:info@legacywestventures.com">Contact</a>
       <a href="/privacy.html">Privacy</a>
+      <a href="../learn/" data-learn="" data-learn-show="reveal" hidden>Help videos</a>
     </div>
   </div>
 </footer>
