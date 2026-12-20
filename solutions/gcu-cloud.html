@@ -330,6 +330,47 @@
     </div>
   </section>
 
+  <!-- HOLD (help-and-videos-west): publish only when Tony releases West to customers. Facts checked 2026-12-20 against
+       gcu-cloud server/src/ai.js (FEATURES.west), server/src/learn.js (offer_video), docs/ai-assistant-plan.md,
+       docs/help-context-and-voice-plan.md and privacy.html section 4. Lines marked VERIFY describe work that was not
+       deployed on 2026-12-20: confirm each is live before publishing, or delete it. -->
+  <section class="solution-section">
+    <div class="container">
+      <span class="kicker">West, Your GCU Assistant</span>
+      <h2 class="h2">Ask Why. West Looks It Up.</h2>
+      <p class="muted why-lead">West is the assistant inside GCU Cloud and the LWV-GCU app. Ask it about your rooms the way you would ask your head grower, and it answers from your site's own records: the readings, when each piece of equipment switched, the rules in charge, the alerts that went out, the grow program and the notes on your photos.</p>
+      <div class="why-grid">
+        <div class="feature-card">
+          <h3>Answers why and when</h3>
+          <p>"Why did the dehumidifier run all night?" "When did CO<sub>2</sub> last fall below 800?" West looks it up in the room's history and answers with the numbers.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Suggests. You decide.</h3>
+          <p>When a change would help, West prepares it as a card. Nothing changes until someone with the right role taps Apply, and the change is recorded under their name.</p>
+        </div>
+        <!-- VERIFY: screen context = GCU Cloud server 1.68.0 / UI 1.35.0 and app update 41 (help-context plan section 1); not deployed on 2026-12-20 -->
+        <div class="feature-card">
+          <h3>Knows what you are looking at</h3>
+          <p>Open West from a room's rules and ask about "this rule": West already knows which GCU and which output you mean, and answers for that screen first.</p>
+        </div>
+        <!-- VERIFY: the talk button in the web panel (plan section 2.3) was not built on 2026-12-20; West's voice is switched on per site -->
+        <div class="feature-card">
+          <h3>Ask out loud</h3>
+          <p>Tap the talk button in the LWV-GCU app, or in GCU Cloud in Chrome, Edge or Safari, and ask with your hands full. West answers in its own voice, and the answer stays on the screen as text.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Shows you the video</h3>
+          <p>When one of our short help videos covers your question, West answers first, then puts the video on your screen.</p>
+        </div>
+        <div class="feature-card">
+          <h3>A morning summary, if you want one</h3>
+          <p>Switch it on and West tells you what happened overnight: findings, alerts sent, GCUs that went offline and the changes people made.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- /HOLD -->
+
   <section class="solution-section">
     <div class="container">
       <div class="two-col">
@@ -356,7 +397,7 @@
             <dt>Can I change settings at the GCU itself?</dt>
             <dd>Yes. The LWV-GCU app connects to the GCU over Bluetooth when you are in the room, even with no signal, and GCU Cloud shows any changes made there.</dd>
             <dt>Is there help inside GCU Cloud?</dt>
-            <dd>Yes. The help assistant on every page answers how a feature works and what your rooms are doing right now, from the same live readings you see. It only reads: it cannot change a setting or switch anything.</dd>
+            <dd>Yes. The help assistant on every page answers how a feature works and what your rooms are doing right now, from the same live readings you see. It only reads: it cannot change a setting or switch anything.<!-- HOLD VERIFY: GCU Cloud 1.68.0 (screen context; plain help chat too, so this sentence may go live at that deploy, before West) --> It knows which screen you have open, so "this rule" or "this GCU" means the one in front of you.<!-- /HOLD --></dd>
             <dt>Can I run it on site instead?</dt>
             <dd>Yes. <a href="./gcu-manager.html">GCU Manager</a> is the same platform on a server at your facility.</dd>
           </dl>
